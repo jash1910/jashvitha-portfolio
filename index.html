@@ -1,178 +1,381 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jashvitha Omkaram | Data Analyst</title>
-    <meta name="description" content="Portfolio of Jashvitha Omkaram, Data Analyst">
-    <link rel="stylesheet" href="style.css">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Jashvitha Omkaram — builds agents, checks numbers</title>
+<meta name="description" content="Jashvitha Omkaram: agentic AI, hybrid RAG, an MCP server that refuses to overspend, and a Verilog pipeline that got 26% faster. B.Tech CS & AI, Newton School of Technology." />
+<meta property="og:title" content="Jashvitha Omkaram — builds agents, checks numbers" />
+<meta property="og:description" content="Four projects. Every number has a receipt." />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='26' fill='%23F6F4EF'/%3E%3Ccircle cx='50' cy='50' r='17' fill='%23C6F04A'/%3E%3C/svg%3E" />
 </head>
 <body>
-    <div class="background-effects">
-        <div class="glow-orb orb-1"></div>
-        <div class="glow-orb orb-2"></div>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="#top">Jashvitha <span class="dot-mark"></span></a>
+    <nav class="nav-links">
+      <a href="#work">Work</a>
+      <a href="#receipts">Receipts</a>
+      <a href="#offclock">Off the clock</a>
+    </nav>
+    <a class="pill pill-ink" href="mailto:jashvitha1917@gmail.com">Let's talk <span class="arr">&nearr;</span></a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="micro-row">
+      <span class="micro"><i class="dot-lime"></i> A little code. A lot of evidence.</span>
+      <span class="micro">Agents &middot; Retrieval &middot; Silicon</span>
     </div>
 
-    <nav class="navbar">
-        <div class="nav-content">
-            <a href="#" class="logo">JO.</a>
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-            <a href="Resume-Jashvitha Lakshmi Omkaram (8).pdf" class="btn-resume" download>
-                <i class="fas fa-arrow-down"></i> Resume
-            </a>
+    <h1 class="mega">
+      <span class="mega-a">Builds agents.</span>
+      <span class="mega-b"><em>Checks the numbers.</em></span>
+    </h1>
+
+    <div class="hero-grid">
+      <div class="hero-card">
+        <p class="eyebrow">Hello, I'm Jashvitha</p>
+        <h2 class="card-title">AI systems that <em>show their working.</em></h2>
+        <p class="body-copy">
+          B.Tech Artificial Intelligence at Newton School of Technology, semester five. I build agentic pipelines,
+          a hybrid retrieval stack, and one MCP server whose whole job is to stop an agent from
+          spending money it shouldn't.
+        </p>
+        <p class="body-copy">
+          Three projects are AI. One is a Verilog pipeline. All four end with a number I can point at
+          in a file, which is the only reason I trust any of them.
+        </p>
+        <div class="hero-actions">
+          <a class="pill pill-lime" href="#work">See the four <span class="arr">&darr;</span></a>
+          <a class="pill pill-line" href="assets/Jashvitha-Omkaram-Resume.pdf">R&eacute;sum&eacute; <span class="arr">&nearr;</span></a>
         </div>
-    </nav>
+        <p class="hero-meta">jashvitha1917@gmail.com &middot; Hyderabad &middot; open to SWE + AI/ML internships</p>
+      </div>
 
-    <main class="container">
-        <!-- Hero Section -->
-        <section id="about" class="hero">
-            <div class="hero-content">
-                <div class="badge">Open to Opportunities</div>
-                <h1 class="hero-title">Hi, I'm <span class="highlight">Jashvitha Omkaram</span></h1>
-                <h2 class="hero-subtitle">Data Analyst & Strategist</h2>
-                <p class="hero-desc">
-                    I specialize in SQL, Python, and Tableau to turn complex datasets into actionable business insights. Passionate about problem-solving and driving strategic decisions through data.
-                </p>
-                <div class="hero-actions">
-                    <a href="#projects" class="btn-primary">View My Work</a>
-                    <div class="social-links">
-                        <a href="https://www.linkedin.com/in/jashvitha-omkaram-0146aa311" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="#" aria-label="Kaggle"><i class="fab fa-kaggle"></i></a>
-                        <a href="mailto:jashvitha1917@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
-                    </div>
-                </div>
-            </div>
-            <div class="hero-visual">
-                <div class="image-wrapper">
-                    <img src="image copy.png" alt="Jashvitha Omkaram">
-                </div>
-            </div>
-        </section>
+      <div class="hero-art">
+        <div class="portrait-tile">
+          <img src="assets/portrait.jpg" alt="Jashvitha Omkaram" width="760" height="932" />
+          <span class="tile-label">the actual me</span>
+        </div>
+        <span class="sticker sticker-1">reads her own repo READMEs</span>
+        <span class="sticker sticker-2">will not invent a URL</span>
+        <span class="sticker sticker-3">Bharatanatyam-trained</span>
+      </div>
+    </div>
+  </section>
 
-        <!-- Skills Section -->
-        <section class="skills-section">
-            <p class="skills-label">Core Competencies</p>
-            <div class="skills-container">
-                <div class="skill-tag"><i class="fas fa-database"></i> SQL</div>
-                <div class="skill-tag"><i class="fab fa-python"></i> Python</div>
-                <div class="skill-tag"><i class="fas fa-chart-pie"></i> Tableau</div>
-                <div class="skill-tag"><i class="fas fa-file-excel"></i> Excel</div>
-                <div class="skill-tag"><i class="fas fa-chart-line"></i> Data Visualization</div>
-                <div class="skill-tag"><i class="fas fa-search-dollar"></i> Business Analytics</div>
-            </div>
-        </section>
+  <!-- ================= TICKER ================= -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>four projects</span><i>&#10022;</i>
+      <span>zero invented numbers</span><i>&#10022;</i>
+      <span>253 tests green in 2.9s</span><i>&#10022;</i>
+      <span>$800 asked for, $20 allowed</span><i>&#10022;</i>
+      <span>every claim has a receipt</span><i>&#10022;</i>
+      <span>four projects</span><i>&#10022;</i>
+      <span>zero invented numbers</span><i>&#10022;</i>
+      <span>253 tests green in 2.9s</span><i>&#10022;</i>
+      <span>$800 asked for, $20 allowed</span><i>&#10022;</i>
+      <span>every claim has a receipt</span><i>&#10022;</i>
+    </div>
+  </div>
 
-        <!-- Projects Section -->
-        <section id="projects" class="projects-section">
-            <div class="section-header">
-                <h2>Featured Projects</h2>
-                <p>A selection of my recent data analysis work.</p>
-            </div>
-            
-            <div class="projects-grid">
-                <!-- Project 1 -->
-                <article class="project-card">
-                    <div class="card-inner">
-                        <div class="project-image">
-                            <img src="image.png" alt="Credit Fraud Detection">
-                            <div class="overlay">
-                                <a href="https://public.tableau.com/app/profile/jashvitha.omkaram/viz/BNBnycalmostfinal/Dashboard1?publish=yes" class="btn-view"><i class="fas fa-external-link-alt"></i> View Project</a>
-                            </div>
-                        </div>
-                        <div class="project-info">
-                            <h3>NYC Airbnb Smart Booking Intelligence</h3>
-                            <p>Client-side Airbnb analytics dashboard built in Tableau to help users compare listings based on price, location, demand, availability, and value for money for smarter booking decisions.</p>
-                            <div class="tech-stack">
-                                <span>Tableau</span>
-                                <span>Python</span>
-                                <span>Business Analysis</span>
-                            </div>
-                        </div>
-                    </div>
-                </article>
+  <!-- ================= WORK ================= -->
+  <section id="work" class="section">
+    <div class="sec-head">
+      <p class="eyebrow">Selected work &middot; 01</p>
+      <h2 class="sec-title">Four things I <em>actually finished.</em></h2>
+      <p class="sec-note">Newest first. The little screens inside each card are mock panels I drew from the project's own README, not live demos. The receipts section says where every number comes from.</p>
+    </div>
 
-                <!-- Project 2 -->
-                <article class="project-card">
-                    <div class="card-inner">
-                        <div class="project-image">
-                            <img src="image copy 2.png" alt="Crime Data Analysis">
-                            <div class="overlay">
-                                <a href="https://github.com/chinmay7980/SectionA_Group12_Loan_Default_Risk_Analysis_Dashboard" class="btn-view"><i class="fas fa-external-link-alt"></i> View Project</a>
-                            </div>
-                        </div>
-                        <div class="project-info">
-                            <h3>Bank Loan Applications</h3>
-                            <p>Bank loan risk analysis dashboard built in Excel to monitor loan performance, borrower profiles, default risk, repayment behavior, and credit patterns for smarter lending decisions.</p>
-                            <div class="tech-stack">
-                                <span>Excel</span>
-                                <span>Group</span>
-                                <span>Data Cleaning</span>
-                            </div>
-                        </div>
-                    </div>
-                </article>
+    <!-- 1 spend-envelope -->
+    <article class="project">
+      <div class="mock mock-lime">
+        <div class="mock-head"><span class="mock-tag">spend-envelope</span><span class="mock-note">mock panel &middot; not a live demo</span></div>
+        <div class="flow">
+          <div class="flow-step"><b>01</b><span>dry run</span><small>proposal only</small></div>
+          <div class="flow-step is-key"><b>02</b><span>approval</span><small>human CLI</small></div>
+          <div class="flow-step"><b>03</b><span>commit</span><small>runs once</small></div>
+          <div class="flow-step"><b>04</b><span>audit</span><small>hash chain</small></div>
+        </div>
+        <div class="approve">
+          <div class="approve-row"><span>action</span><b>refund</b></div>
+          <div class="approve-row"><span>amount</span><b>20.00 USD</b></div>
+          <div class="approve-row"><span>requested</span><b>40 refunds &middot; 800.00 USD</b></div>
+          <div class="approve-row"><span>fingerprint</span><b class="mono">9c4f&hellip;7ab2 &check;</b></div>
+        </div>
+        <div class="term">
+          <span class="term-line"><i>$</i> spend approve --id 7f3a&hellip; --amount 20.00</span>
+          <span class="term-ok">sha256 matched &middot; commit ran once</span>
+          <span class="term-bad">loop blocked: 3rd identical refund in 10 min</span>
+        </div>
+        <div class="mock-foot">
+          <span class="chip-mini">Stripe test mode</span>
+          <span class="chip-mini">mock provider &middot; no real money</span>
+          <span class="chip-mini">no approve tool</span>
+        </div>
+      </div>
+      <div class="project-body">
+        <p class="eyebrow">01 / MCP infrastructure &middot; Python</p>
+        <h3 class="project-name">spend-envelope</h3>
+        <p class="project-sub"><em>An agent that can move money, and mostly can't.</em></p>
+        <p class="body-copy">
+          An MCP server for agents that touch Stripe. Dry run first, then an approval bound to the exact
+          objects and amounts, then a commit that runs once. Ask it to refund forty people and it stops at the second.
+        </p>
+        <ul class="bullets">
+          <li>Four tools and no more. <b>There is no approve tool</b>: approval is a command a human runs in their own terminal, so the agent has no path from pending to approved.</li>
+          <li>Approvals are fingerprinted with sha256 over action, amount, currency and resolved object IDs. Change a digit and the approval stops matching.</li>
+          <li>Append-only log, hash-chained row by row. <b>253 tests in 2.9s</b>; the 40-refund demo moves <b>$20 instead of $800</b>.</li>
+          <li>Every run is offline against a mock provider, or against Stripe <b>test mode</b> only: the adapter refuses any key that isn't a test key. <b>No real money moved at any point.</b> Source is public on GitHub.</li>
+        </ul>
+        <div class="project-foot">
+          <div class="chips"><span>Python</span><span>FastMCP</span><span>Stripe test mode</span><span>pytest</span></div>
+          <a class="textlink" href="https://github.com/jash1910/spend-envelope">GitHub &nearr;</a>
+        </div>
+      </div>
+    </article>
 
-                <!-- Project 3 -->
-                <article class="project-card">
-                    <div class="card-inner">
-                        <div class="project-image">
-                            <img src="image copy 4.png" alt="Compensation Analysis">
-                            <div class="overlay">
-                                <a href="https://public.tableau.com/app/profile/jashvitha.omkaram/viz/Uberdashboard_17774020261090/Dashboard1?publish=yes" class="btn-view"><i class="fas fa-external-link-alt"></i> View Project</a>
-                            </div>
-                        </div>
-                        <div class="project-info">
-                            <h3>Uber Dashboard</h3>
-                            <p>Uber ride analytics dashboard built in Tableau to track trips, fare patterns, rider behavior, trip status, payment methods, and city-wise performance for better operational and business decisions.</p>
-                            <div class="tech-stack">
-                                <span>Tabulae</span>
-                                <span>Dashboarding</span>
-                                <span>Statistics</span>
-                            </div>
-                        </div>
-                    </div>
-                </article>
+    <!-- 2 ArchonAI -->
+    <article class="project project-flip">
+      <div class="mock mock-sky">
+        <div class="mock-head"><span class="mock-tag">ArchonAI</span><span class="mock-note">mock panel &middot; not a live demo</span></div>
+        <div class="graph">
+          <span class="node">plan</span><span class="wire"></span>
+          <span class="node">retrieve</span><span class="wire"></span>
+          <span class="node">graph</span><span class="wire"></span>
+          <span class="node">generate</span>
+          <span class="node node-key">critic</span><span class="wire"></span>
+          <span class="node">sandbox</span><span class="wire"></span>
+          <span class="node">format</span>
+          <span class="loop-note">&uarr; critic sends weak answers back for re-execution</span>
+        </div>
+        <div class="answer">
+          <div class="answer-top"><span class="mono">answer</span><span class="conf">confidence 0.86</span></div>
+          <p class="answer-text">handle_retry() returns the cached token because of the decorator on line 44</p>
+          <div class="answer-foot">
+            <span class="chip-mini">citation: auth/session.py:44</span>
+            <span class="chip-mini">ran in sandbox &check;</span>
+          </div>
+        </div>
+        <div class="stat-strip">
+          <span><b>7</b> agents</span>
+          <span><b>10K+</b> chunks</span>
+          <span><b>&minus;40%</b> hallucination</span>
+        </div>
+        <div class="mock-foot">
+          <span class="chip-mini">10K+ chunks</span>
+          <span class="chip-mini">BM25 + vectors, RRF</span>
+          <span class="chip-mini">critic &rarr; re-execute &rarr; &minus;40% hallucination</span>
+          <span class="chip-mini">hosted demo: UI only, backend offline</span>
+        </div>
+      </div>
+      <div class="project-body">
+        <p class="eyebrow">02 / Agentic RAG &middot; LangGraph</p>
+        <h3 class="project-name">ArchonAI</h3>
+        <p class="project-sub"><em>Code intelligence you can check.</em></p>
+        <p class="body-copy">
+          Ask a question about a codebase, get an answer with citations, a confidence score, and code that
+          was actually executed before you saw it.
+        </p>
+        <ul class="bullets">
+          <li>Seven LangGraph agents in a line: planner, retriever, knowledge graph, generator, critic, sandbox, formatter. The critic plus re-execute loop cut hallucinations <b>~40%</b>.</li>
+          <li>Hybrid retrieval over <b>10K+ code chunks</b>: ChromaDB vectors and BM25 fused with reciprocal rank fusion, plus an AST-built graph in Neo4j for inheritance and imports.</li>
+          <li>QLoRA fine-tune of DeepSeek-Coder on <b>2K+ synthetic samples</b>, worth <b>~15%</b> accuracy over the base model.</li>
+        </ul>
+        <div class="project-foot">
+          <div class="chips"><span>LangGraph</span><span>ChromaDB</span><span>Neo4j</span><span>FastAPI</span><span>QLoRA</span></div>
+          <span class="links">
+            <a class="textlink" href="https://agentic-code-intelligence.vercel.app/">Demo &nearr;</a>
+            <a class="textlink" href="https://github.com/jash1910/Agentic-code-Intelligence">GitHub &nearr;</a>
+          </span>
+        </div>
+      </div>
+    </article>
 
-                <!-- Project 4 -->
-                <article class="project-card">
-                    <div class="card-inner">
-                        <div class="project-image">
-                            <img src="image copy 3.png" alt="Marketing Optimization">
-                            <div class="overlay">
-                                <a href="#" class="btn-view"><i class="fas fa-external-link-alt"></i> View Project</a>
-                            </div>
-                        </div>
-                        <div class="project-info">
-                            <h3>US Wildfire Dashboard</h3>
-                            <p>US Wildfire Analysis dashboard built in Tableau to track wildfire patterns, affected regions, seasonal trends, fire causes, and damage impact for better risk assessment and disaster management.</p>
-                            <div class="tech-stack">
-                                <span>Python</span>
-                                <span>Data cleaning</span>
-                                <span>Tabulae</span>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-            </div>
-        </section>
+    <!-- 3 TRACE -->
+    <article class="project">
+      <div class="mock mock-pink">
+        <div class="mock-head"><span class="mock-tag">TRACE</span><span class="mock-note">mock panel &middot; not a live demo</span></div>
+        <div class="report">
+          <div class="report-title">Market note &middot; drafted from 12 sources</div>
+          <div class="bar-line"></div>
+          <div class="bar-line short"></div>
+          <div class="report-line"><span class="cit">[1]</span> figure read from the page, this run</div>
+          <div class="report-line"><span class="cit">[2]</span> conflicting number, flagged not smoothed</div>
+          <div class="bar-line"></div>
+          <div class="chart-mini">
+            <span style="--h:38%"></span><span style="--h:64%"></span><span style="--h:52%"></span><span style="--h:88%"></span><span style="--h:70%"></span>
+          </div>
+          <div class="report-line"><span class="cit">[3]</span> chart built only from the kept sources</div>
+        </div>
+        <div class="followup">
+          <span class="fu-q">you: which source disagrees?</span>
+          <span class="fu-a">[2] &middot; page 4, kept in the store</span>
+        </div>
+        <div class="mock-foot">
+          <span class="chip-mini">research</span><span class="chip-mini">&rarr; fact-check</span>
+          <span class="chip-mini">&rarr; analyst</span><span class="chip-mini">&rarr; visualise</span>
+          <span class="chip-mini">&rarr; write</span>
+        </div>
+      </div>
+      <div class="project-body">
+        <p class="eyebrow">03 / Multi-agent research &middot; Gemini</p>
+        <h3 class="project-name">TRACE</h3>
+        <p class="project-sub"><em>Research that shows its sources.</em></p>
+        <p class="body-copy">
+          Give it a topic, get a report with charts and citations in minutes, then ask follow-ups answered
+          from the sources it kept rather than from model memory.
+        </p>
+        <ul class="bullets">
+          <li>Five agents in sequence: research, fact-check, analyst, visualization, writer. The fact-checker flags conflicts between sources instead of smoothing them over.</li>
+          <li>RAG chat over ChromaDB, so every answer traces back to a page it actually read.</li>
+          <li>Every agent call passes a security gate: intent check, risk score, multi-turn injection detection, hash-chained audit log, benchmarked against four attack vectors.</li>
+        </ul>
+        <div class="project-foot">
+          <div class="chips"><span>LangGraph</span><span>Gemini API</span><span>ChromaDB</span><span>Tavily</span><span>Streamlit</span></div>
+          <a class="textlink" href="https://github.com/jash1910/Trace_AI">GitHub &nearr;</a>
+        </div>
+      </div>
+    </article>
 
-        <!-- Footer / Contact -->
-        <footer id="contact" class="footer">
-            <div class="footer-content">
-                <h2>Let's build something great together.</h2>
-                <p>Currently open for new opportunities.</p>
-                <a href="mailto:jashvitha1917@gmail.com" class="btn-primary large">Get In Touch</a>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2026 Jashvitha Omkaram. All rights reserved.</p>
-            </div>
-        </footer>
-    </main>
+    <!-- 4 pipeline -->
+    <article class="project project-flip">
+      <div class="mock mock-peach">
+        <div class="mock-head"><span class="mock-tag">pipeline hazard unit</span><span class="mock-note">mock panel &middot; not a live demo</span></div>
+        <div class="stages">
+          <span class="stage">IF</span><span class="stage">ID</span><span class="stage stage-key">EX</span>
+          <span class="stage">MEM</span><span class="stage">WB</span>
+          <span class="bypass">forwarding bypasses the stall</span>
+        </div>
+        <div class="timing">
+          <span class="timing-lab">stall cycles without forwarding</span>
+          <div class="ticks">
+            <span></span><span></span><span class="stall"></span><span></span><span class="stall"></span>
+            <span></span><span></span><span class="stall"></span><span></span><span></span><span></span><span></span>
+          </div>
+          <span class="timing-note">grey = cycle spent waiting on the hazard</span>
+        </div>
+        <div class="cycles">
+          <div class="cycle-row"><span class="cycle-lab">no handling</span><span class="cycle-bar" style="--w:100%"></span><span class="cycle-val">214</span></div>
+          <div class="cycle-row"><span class="cycle-lab">forwarding</span><span class="cycle-bar key" style="--w:74%"></span><span class="cycle-val">158</span></div>
+          <span class="cycle-note">&minus;26.2% cycles on the directed test set</span>
+        </div>
+        <div class="mock-foot"><span class="chip-mini">16/16 directed tests</span><span class="chip-mini">CPI 1.463 &rarr; 1.137</span><span class="chip-mini">load-use interlock</span></div>
+      </div>
+      <div class="project-body">
+        <p class="eyebrow">04 / Verilog &middot; team of four</p>
+        <h3 class="project-name">Pipeline hazard unit</h3>
+        <p class="project-sub"><em>How much forwarding actually saves.</em></p>
+        <p class="body-copy">
+          A five-stage MIPS-style pipeline in Verilog, and a measured answer to a question most coursework
+          leaves at "forwarding is faster".
+        </p>
+        <ul class="bullets">
+          <li>Three modes on one datapath: no handling as a negative control, stall-only, and forwarding with a load-use interlock.</li>
+          <li><b>16/16</b> directed tests correct; forwarding cut cycles from <b>214 to 158</b>, a 26.2% reduction.</li>
+          <li>Random regression: aggregate CPI fell from <b>1.463 to 1.137</b>. I wrote the golden model and stall monitor that made those numbers checkable, and led the team.</li>
+        </ul>
+        <div class="project-foot">
+          <div class="chips"><span>Verilog</span><span>Icarus Verilog</span><span>Python</span><span>Matplotlib</span></div>
+          <a class="textlink" href="https://github.com/jash1910/Pipeline-hazard-detection-and-forwarding-unit">GitHub &nearr;</a>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <!-- ================= RECEIPTS ================= -->
+  <section id="receipts" class="section">
+    <div class="receipt-card">
+      <div class="receipt-head">
+        <p class="eyebrow eyebrow-light">The receipts</p>
+        <h2 class="sec-title light">Every number, <em>with its source.</em></h2>
+        <p class="sec-note light">I'd rather you checked than trusted me. This is where each figure above comes from.</p>
+      </div>
+      <ul class="receipt-list">
+        <li><span class="claim">253 tests, 2.9s</span><span class="src">pytest run, spend-envelope README</span></li>
+        <li><span class="claim">$20 instead of $800</span><span class="src">demo/demo_refund_40.py transcript</span></li>
+        <li><span class="claim">~40% fewer hallucinations &middot; 10K+ chunks &middot; 2K+ samples &middot; ~15% gain</span><span class="src">resume + Agentic-code-Intelligence README</span></li>
+        <li><span class="claim">16/16 tests &middot; 214 &rarr; 158 cycles &middot; CPI 1.463 &rarr; 1.137</span><span class="src">pipeline README + reports/random_regression.csv</span></li>
+      </ul>
+      <p class="receipt-note">
+        Every figure above is copied from the file named next to it, not from memory. If you want to check
+        one, the repo is one click away.
+      </p>
+    </div>
+  </section>
+
+  <!-- ================= OFF THE CLOCK ================= -->
+  <section id="offclock" class="section">
+    <div class="sec-head">
+      <p class="eyebrow">Off the clock &middot; 02</p>
+      <h2 class="sec-title">The part that isn't <em>a job title.</em></h2>
+    </div>
+    <div class="off-grid">
+      <div class="dance-card">
+        <p class="beat"><span>ta</span><span>ka</span><span>dhi</span><span>mi</span></p>
+        <p class="body-copy">
+          Bharatanatyam, trained and performed, including at Golconda Fort in Hyderabad in 2017, plus a
+          long-running working relationship with Tollywood dance breaks. The useful part is the discipline:
+          eight beats, no shortcuts, and the audience notices when you fudge one.
+        </p>
+      </div>
+      <div class="side-card">
+        <h4 class="side-title">Also</h4>
+        <p class="body-copy">Zonal-level tennis. Good at losing a point and playing the next one anyway.</p>
+        <h4 class="side-title">Currently</h4>
+        <p class="body-copy">Semester five. Shipping side projects between exams, which is its own hazard-detection problem.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TOOLKIT ================= -->
+  <section class="section">
+    <div class="sec-head">
+      <p class="eyebrow">Toolkit &middot; 03</p>
+      <h2 class="sec-title">Different skills. <em>One stubborn habit.</em></h2>
+      <p class="sec-note">The habit: measure it before claiming it.</p>
+    </div>
+    <div class="tool-card">
+      <div class="tool-row"><span class="tool-lab">Languages</span><span class="tool-val">Python &middot; JavaScript &middot; TypeScript &middot; SQL &middot; Verilog</span></div>
+      <div class="tool-row"><span class="tool-lab">AI &amp; retrieval</span><span class="tool-val">LangGraph &middot; LangChain &middot; RAG &middot; QLoRA &middot; ChromaDB &middot; Neo4j &middot; scikit-learn &middot; XGBoost &middot; Gemini API</span></div>
+      <div class="tool-row"><span class="tool-lab">Backend</span><span class="tool-val">FastAPI &middot; MCP &middot; PostgreSQL &middot; Node.js</span></div>
+      <div class="tool-row"><span class="tool-lab">Front &amp; data</span><span class="tool-val">React &middot; Streamlit &middot; Pandas &middot; NumPy &middot; Matplotlib &middot; Tableau</span></div>
+      <div class="tool-row"><span class="tool-lab">Infra</span><span class="tool-val">Git &middot; Docker &middot; AWS &middot; LangSmith &middot; OpenTelemetry</span></div>
+      <div class="tool-row"><span class="tool-lab">Coursework</span><span class="tool-val">DSA &middot; networks &middot; DBMS &middot; computer organisation</span></div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <footer id="contact" class="section">
+    <div class="contact-card">
+      <p class="eyebrow">Say hello</p>
+      <h2 class="contact-title">Hiring? I'm cheaper<br /><em>than a hallucination.</em></h2>
+      <p class="body-copy contact-copy">
+        Open to software engineering and AI/ML internships, remote or in Hyderabad. The fastest way to
+        judge the work is the repos above and the receipts next to them.
+      </p>
+      <div class="hero-actions">
+        <a class="pill pill-ink" href="mailto:jashvitha1917@gmail.com">jashvitha1917@gmail.com</a>
+        <a class="pill pill-line" href="https://github.com/jash1910">GitHub <span class="arr">&nearr;</span></a>
+        <a class="pill pill-line" href="https://linkedin.com/in/jashvitha-omkaram-0146aa311">LinkedIn <span class="arr">&nearr;</span></a>
+      </div>
+      <p class="smallprint">Hand-built, no template, no stock photos. One photo of me, borrowed from my own old site.</p>
+    </div>
+  </footer>
+
+</main>
+
+<script src="script.js" defer></script>
 </body>
 </html>
